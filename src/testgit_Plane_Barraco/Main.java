@@ -7,8 +7,8 @@ package testgit_Plane_Barraco;
 public class Main {
 
     public static void main(String[] args) {
-        System.out.println("A : Agathe");
-        System.out.println("B : Juliette");
+        System.out.println("A : Juliette");
+        System.out.println("B : Agathe");
         
     }
 }
